@@ -223,9 +223,15 @@ oder kausale Validität.
 
 ### Veröffentlichungsstatus
 
-Die Datengrundlage, Ergebnisberichte und Abschlusspräsentation sind verfügbar.
+Das vollständige Analyse-Notebook, die Datengrundlage,
+die Ergebnisberichte, die Abschlusspräsentation und
+die dokumentierten Python-Abhängigkeiten sind auf
+GitHub verfügbar.
 
-Das vollständige Analyse-Notebook und die Dokumentation der Paketabhängigkeiten befinden sich in der technischen Veröffentlichungsvorbereitung. Die plattformübergreifende Reproduzierbarkeit wird vor der endgültigen Freigabe gesondert überprüft.
+Die technische Integrität des Analyse-Notebooks und
+die Reproduzierbarkeit der geprüften Referenzergebnisse
+wurden unter der dokumentierten Google-Colab-Umgebung
+erfolgreich bestätigt.
 
 ---
 
