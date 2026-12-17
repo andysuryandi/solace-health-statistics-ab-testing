@@ -1,13 +1,193 @@
 # Solace Health Clinics – Statistics & A/B Testing
 
-Statistisches Data-Analytics-Portfolio-Projekt
-zur Analyse von Klinikterminen, Wartezeiten
-und zur Entwicklung eines geeigneten A/B-Testdesigns.
+**Statistical Data Analysis | Hypothesis Testing | Experimental Design | Healthcare Analytics**
 
-## Projektstatus
+Ein Data-Analytics-Portfolio-Projekt zur statistischen Untersuchung von Klinikterminen, zur Optimierung des Terminmanagements und zur Entwicklung eines methodisch geeigneten A/B-Testdesigns.
 
-In Vorbereitung.
+`Python` · `Pandas` · `NumPy` · `SciPy` · `Statsmodels` · `Matplotlib` · `Seaborn`
 
-## Datenherkunft
+---
 
-Vollständig synthetische Kursdaten von MSIT.
+## 1. Executive Summary
+
+Solace Health Clinics steht vor der Herausforderung, Wartezeiten zu reduzieren, versäumte Termine zu vermeiden und die Terminorganisation datenbasiert zu verbessern.
+
+Dieses Projekt verbindet explorative Datenanalyse, statistische Hypothesentests, Regressionsmodelle, Robustheitsprüfungen und experimentelles Design.
+
+Im Mittelpunkt steht nicht allein die statistische Signifikanz, sondern auch die praktische Relevanz der Ergebnisse, die Qualität der Datengrundlage und die methodische Belastbarkeit datenbasierter Entscheidungen.
+
+### Zentrale Erkenntnisse
+
+| Analysebereich | Ergebnis |
+|---|---|
+| Datenqualität | 9 zusätzliche identische Datensätze identifiziert |
+| Analysedatensatz | 1.200 eindeutige Kliniktermine |
+| Patientenstruktur | 1.180 unterschiedliche Patienten |
+| Fehlende Zufriedenheitsangaben | 123 |
+| Versäumte Termine | 129 (10,75 %) |
+| Wartezeiten in Downtown | Durchschnittlich 12,18 Minuten |
+| A/B-Testdesign | Methodische Überarbeitung des ursprünglichen Versuchsplans empfohlen |
+
+---
+
+## 2. Business-Fragestellung
+
+**Was kann Solace Health Clinics aus den Termindaten über Wartezeiten ableiten, und wie lässt sich prüfen, ob SMS-Erinnerungen versäumte Termine reduzieren?**
+
+Die Untersuchung verfolgt vier analytische Teilziele:
+
+- Bewertung der Datenqualität und statistischer Zusammenhänge.
+- Prüfung, ob die durchschnittliche Wartezeit in Downtown unter 15 Minuten liegt.
+- Statistischer Vergleich der Wartezeiten zwischen Riverside und Downtown.
+- Bewertung und Weiterentwicklung eines A/B-Testdesigns für SMS-Erinnerungen.
+
+---
+
+## 3. Datengrundlage
+
+Die Analyse basiert auf vollständig synthetischen Kursdaten, die von MSIT im Rahmen des Ausbildungsmoduls Statistics & A/B Testing bereitgestellt wurden.
+
+| Merkmal | Beschreibung |
+|---|---|
+| Datenquelle | MSIT – synthetische Kliniktermindaten |
+| Rohdatensätze | 1.209 |
+| Ursprüngliche Variablen | 14 |
+| Bereinigte Datensätze | 1.200 |
+| Unterschiedliche Patienten | 1.180 |
+| Klinikstandorte | 4 |
+| Beobachtungszeitraum | 05.01.2026–05.04.2026 |
+| Beobachtungseinheit | Kliniktermin |
+
+Die unveränderte Kursdatei und die Dokumentation ihrer Datenintegrität befinden sich im Verzeichnis [data](data/).
+
+---
+
+## 4. Analytischer Ansatz
+
+| Checkpoint | Schwerpunkt | Methodische Umsetzung |
+|---|---|---|
+| 1 | Datenqualität und statistische Zusammenhänge | Datenbereinigung, deskriptive Statistik, Korrelationsanalyse, Regression und Chi-Quadrat-Test |
+| 2 | Wartezeiten in Downtown | Einstichproben-t-Test, Konfidenzintervalle, Effektstärken und Robustheitsprüfungen |
+| 3 | Vergleich der Klinikstandorte | Welch-t-Test, Mann-Whitney-U-Test, Sensitivitätsanalysen und Kontrolle potenzieller Störvariablen |
+| 4 | Experimentelles Design | Bewertung der Randomisierung, Power-Analyse, Stichprobengröße, MDE und alternatives A/B-Testdesign |
+
+Ergänzende Verfahren berücksichtigen Patientenabhängigkeiten, multiple Hypothesentests und methodische Unsicherheiten.
+
+---
+
+## 5. Handlungsempfehlungen
+
+### Datenqualität verbessern
+
+Fehlwertmuster, ungewöhnliche Beobachtungen und die fachliche Plausibilität einzelner Terminmerkmale sollten systematisch untersucht werden.
+
+### Wartezeiten gezielt optimieren
+
+Standortbezogene Unterschiede sollten unter Berücksichtigung ihrer statistischen und praktischen Relevanz untersucht werden.
+
+### Patientenabhängigkeiten berücksichtigen
+
+Wiederholte Termine derselben Person können statistische Abhängigkeiten verursachen und sollten bei der Wahl geeigneter Analyseverfahren berücksichtigt werden.
+
+### A/B-Testdesign weiterentwickeln
+
+Die Wirksamkeit von SMS-Erinnerungen sollte mit einem geeigneten randomisierten Versuchsdesign, klar definierten Zielgrößen und einer ausreichenden Stichprobengröße untersucht werden.
+
+---
+
+## 6. Statistische und technische Kompetenzen
+
+| Kompetenzbereich | Methoden und Werkzeuge |
+|---|---|
+| Datenqualität | Missing-Value-Analyse, Duplikatprüfung, Plausibilitätsprüfung und IQR-Verfahren |
+| Deskriptive Statistik | Lage- und Streuungsmaße, Häufigkeitsverteilungen |
+| Wahrscheinlichkeitsmodelle | Statistische Wahrscheinlichkeitsverteilungen |
+| Hypothesentests | Einstichproben-t-Test, Welch-t-Test, Chi-Quadrat-Test und Mann-Whitney-U-Test |
+| Statistische Modellierung | Lineare und logistische Regression |
+| Inferenzstatistik | Standardfehler, Konfidenzintervalle und Effektstärken |
+| Robustheit | Sensitivitätsanalysen und clusterrobuste Verfahren |
+| Multiple Hypothesentests | Holm-Bonferroni-Korrektur |
+| A/B Testing | Power-Analyse, MDE und experimentelles Design |
+| Reproduzierbarkeit | SHA-256-Fingerabdrücke und automatisierte Qualitätskontrollen |
+| Visualisierung | Matplotlib und Seaborn |
+
+---
+
+## 7. Methodische Grenzen
+
+- Die Ergebnisse basieren auf synthetischen Kursdaten und sind nicht unmittelbar auf reale Kliniken übertragbar.
+- Beobachtungsdaten erlauben keinen unmittelbaren Nachweis kausaler Zusammenhänge.
+- Fehlende Zufriedenheitsangaben können Selektionsverzerrungen verursachen.
+- Wiederholte Patientenbesuche können die Annahme unabhängiger Beobachtungen verletzen.
+- Statistische Signifikanz ist nicht automatisch mit praktischer Relevanz gleichzusetzen.
+- Die Wirksamkeit von SMS-Erinnerungen ist durch das entwickelte Versuchsdesign noch nicht empirisch nachgewiesen.
+
+---
+
+## 8. Projektdokumentation
+
+| Dokument | Beschreibung |
+|---|---|
+| [Management Summary](reports/Solace_Management_Summary.pdf) | Zentrale Erkenntnisse und Handlungsempfehlungen |
+| [Checkpoint-Dokumentation 1–4](reports/Solace_Checkpoints_1-4.pdf) | Statistische Analysen und methodische Entscheidungen |
+| [Abschlusspräsentation](presentation/Solace_Health_Clinics_Presentation.pdf) | Visuelle Zusammenfassung der Projektergebnisse |
+| [Datendokumentation](data/README.md) | Datenherkunft und Datenintegrität |
+| [Notebook-Dokumentation](notebooks/README.md) | Analyseaufbau, Methoden und technische Voraussetzungen |
+
+---
+
+## 9. Repository-Struktur
+
+```text
+solace-health-statistics-ab-testing/
+├── data/
+│   ├── README.md
+│   └── solace_visits.csv
+├── notebooks/
+│   └── README.md
+├── presentation/
+│   └── Solace_Health_Clinics_Presentation.pdf
+├── reports/
+│   ├── README.md
+│   ├── Solace_Checkpoints_1-4.pdf
+│   └── Solace_Management_Summary.pdf
+└── README.md
+```
+
+---
+
+## 10. Reproduzierbarkeit und Qualitätssicherung
+
+Die statistische Analyse wurde mit Python in Google Colab entwickelt.
+
+Die technische Qualitätssicherung umfasst automatisierte Datenintegritätsprüfungen, SHA-256-Referenzvergleiche, statistische Konsistenzprüfungen und die Dokumentation der Analyseumgebung.
+
+### Veröffentlichungsstatus
+
+Die Datengrundlage, Ergebnisberichte und Abschlusspräsentation sind verfügbar.
+
+Das vollständige Analyse-Notebook und die Dokumentation der Paketabhängigkeiten befinden sich in der technischen Veröffentlichungsvorbereitung. Die plattformübergreifende Reproduzierbarkeit wird vor der endgültigen Freigabe gesondert überprüft.
+
+---
+
+## 11. Fazit
+
+Dieses Projekt demonstriert einen strukturierten analytischen Entscheidungsprozess – von der Datenqualitätsprüfung über statistische Hypothesentests bis zur Entwicklung eines experimentellen Forschungsdesigns.
+
+Der Schwerpunkt liegt auf nachvollziehbaren, methodisch fundierten und geschäftlich relevanten Erkenntnissen.
+
+---
+
+## Autor
+
+**Andy Suryandi**
+
+Data Analyst in Weiterbildung
+
+Schwerpunkte: Data Analytics, Statistical Analysis, A/B Testing, SQL, Python und Business Intelligence.
+
+[GitHub Portfolio](https://github.com/andysuryandi)
+
+---
+
+*Dieses Projekt entstand im Rahmen des Ausbildungsmoduls Statistics & A/B Testing bei MSIT und dient Bildungs-, Demonstrations- und Portfoliozwecken.*
