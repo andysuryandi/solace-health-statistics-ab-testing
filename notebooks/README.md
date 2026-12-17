@@ -1,25 +1,37 @@
 # Statistische Analyse und A/B Testing
 
-Dieses Verzeichnis ist für das zentrale Analyse-Notebook des Projekts **Solace Health Clinics – Statistics & A/B Testing** vorgesehen.
+Dieses Verzeichnis enthält das zentrale Analyse-Notebook
+des Projekts **Solace Health Clinics – Statistics & A/B Testing**.
 
-## Analyseziel
+## 1. Analyse-Notebook
 
-Statistische Untersuchung von Klinikterminen, Wartezeiten und versäumten Terminen sowie Entwicklung eines methodisch geeigneten A/B-Testdesigns zur Untersuchung der Wirksamkeit von SMS-Erinnerungen.
+- [Notebook auf GitHub ansehen](./Solace_Health_Statistics_Suryandi.ipynb)
+- [Notebook in Google Colab öffnen](https://colab.research.google.com/github/andysuryandi/solace-health-statistics-ab-testing/blob/main/notebooks/Solace_Health_Statistics_Suryandi.ipynb)
 
-## Notebook-Struktur
+## 2. Analyseziel
+
+Statistische Untersuchung von Klinikterminen, Wartezeiten
+und versäumten Terminen sowie Entwicklung eines methodisch
+geeigneten A/B-Testdesigns zur Untersuchung der Wirksamkeit
+von SMS-Erinnerungen.
+
+## 3. Notebook-Struktur
 
 | Abschnitt | Analytischer Schwerpunkt |
 |---|---|
 | 1. Einführung | Projektkontext, Forschungsfragen und Zielsetzung |
 | 2. Datenquelle und Reproduzierbarkeit | Datenimport, Datenintegrität und Analyseumgebung |
-| 3. Checkpoint 1 | Explorative und statistische Datenanalyse |
-| 4. Checkpoint 2 | Statistische Untersuchung der Wartezeiten in Downtown |
-| 5. Checkpoint 3 | Statistischer Vergleich der Klinikstandorte |
-| 6. Checkpoint 4 | Bewertung und Weiterentwicklung des A/B-Testdesigns |
-| 7. Methodische Grenzen und Qualitätssicherung | Limitationen, multiple Hypothesentests und technische Reproduzierbarkeit |
+| 3. Checkpoint 1 | Datenqualität, deskriptive Statistik und Zusammenhänge |
+| 4. Checkpoint 2 | Einseitiger Test zur Downtown-Wartezeit |
+| 5. Checkpoint 3 | Wartezeiten in Riverside und Downtown |
+| 6. Checkpoint 4 | Prüfung und Neuentwurf des SMS-A/B-Tests |
+| 7. Grenzen der Analyse | Methodische Einschränkungen |
 | 8. Gesamtzusammenfassung | Zentrale Erkenntnisse und Handlungsempfehlungen |
 
-## Statistische Methoden
+Das Notebook umfasst 192 Zellen, darunter 125 Markdown-Zellen
+und 67 Code-Zellen, sowie 18 gespeicherte Visualisierungen.
+
+## 4. Statistische Methoden
 
 - Deskriptive Statistik und Wahrscheinlichkeitsverteilungen
 - Pearson-Korrelation
@@ -32,50 +44,118 @@ Statistische Untersuchung von Klinikterminen, Wartezeiten und versäumten Termin
 - Holm-Bonferroni-Korrektur
 - Power-Analyse und Minimum Detectable Effect (MDE)
 
-## Technische Voraussetzungen
+## 5. Technische Voraussetzungen
 
-Die Analyse wurde mit Python in Google Colab entwickelt.
+### Validierte Referenzumgebung
 
-| Bibliothek | Verwendungszweck |
+| Komponente | Version / Information |
 |---|---|
-| Pandas | Datenverarbeitung und Datenqualitätsprüfung |
-| NumPy | Numerische Berechnungen |
-| Matplotlib | Datenvisualisierung |
-| Seaborn | Statistische Visualisierung |
-| SciPy | Statistische Tests und Wahrscheinlichkeitsmodelle |
-| Statsmodels | Statistische Modellierung und Power-Analyse |
+| Python | 3.13.18 |
+| Implementierung | CPython |
+| Betriebssystem | Linux |
+| Architektur | x86_64 |
+| Laufzeitumgebung | Google Colab |
 
-Die konkreten Paketversionen werden für die Portfolio-Veröffentlichung gesondert dokumentiert.
+### Python-Abhängigkeiten
 
-## Reproduzierbarkeit und Qualitätssicherung
+| Bibliothek | Version | Verwendungszweck |
+|---|---|---|
+| Pandas | 2.2.3 | Datenverarbeitung und Datenqualität |
+| NumPy | 2.4.6 | Numerische Berechnungen |
+| Matplotlib | 3.10.0 | Statistische Visualisierungen |
+| Seaborn | 0.13.2 | Explorative Visualisierungen |
+| SciPy | 1.16.3 | Statistische Tests und Verteilungen |
+| Statsmodels | 0.15.0 | Regression, Power und Mehrfachtests |
 
-Das Analyse-Notebook verwendet einen plattformunabhängigen Datenimport und automatisierte Qualitätskontrollen.
+Die direkten Python-Abhängigkeiten sind in der
+[requirements.txt](../requirements.txt) dokumentiert.
 
-Die Qualitätssicherung umfasst insbesondere:
+Installation bei Bedarf:
 
-- Validierung der Datenquelle und Datensatzdimension
-- SHA-256-Prüfung der standardisierten Datenrepräsentationen
-- Prüfung fehlender Werte, Duplikate und Datentypen
-- Statistische Konsistenz- und Robustheitsprüfungen
-- Dokumentation der Analyseumgebung
-- Abschließende technische Referenzprüfungen
+    python -m pip install -r requirements.txt
 
-## Methodische Abgrenzung
+Die Installation erfolgt aus dem Hauptverzeichnis
+des lokal verfügbaren Repositorys.
 
-Die Analyse basiert auf vollständig synthetischen Kursdaten. Statistische Signifikanz, praktische Relevanz und methodische Einschränkungen werden getrennt beurteilt.
+## 6. Ausführung und Reproduzierbarkeit
 
-Zusammenhänge aus Beobachtungsdaten werden nicht als kausale Wirkungsnachweise interpretiert.
+### Ausführung in Google Colab
 
-Die Wirksamkeit von SMS-Erinnerungen soll durch ein geeignetes randomisiertes Versuchsdesign untersucht werden.
+1. Das Analyse-Notebook über den Colab-Link öffnen.
+2. Die Python-Umgebung und Paketversionen kontrollieren.
+3. Bei Bedarf die dokumentierten Abhängigkeiten installieren.
+4. Die Laufzeitumgebung neu starten.
+5. Alle Notebook-Zellen ausführen.
+6. Den abschließenden Bericht zur Reproduzierbarkeit prüfen.
 
-## Veröffentlichungsstatus
+Der Datenimport erfolgt über eine lokale CSV-Datei oder
+direkt über GitHub. Eine persönliche Google-Drive-
+Authentifizierung ist für den Datenimport nicht erforderlich.
 
-Das Analyse-Notebook befindet sich in der technischen Veröffentlichungsvorbereitung. Die Freigabe erfolgt nach Abschluss der ausstehenden Integritäts-, Datenschutz- und Reproduzierbarkeitsprüfungen.
+### Validierungsergebnisse
 
-## Projektnavigation
+Letzte technische Validierung: **17.12.2026**
+
+| Prüfbereich | Ergebnis |
+|---|---|
+| Referenzumgebung | 9/9 PASS |
+| Datenimportprüfung | 4/4 PASS |
+| Numerische Konsistenzprüfungen | 15/15 PASS |
+| IQR-Referenzprüfungen | 3/3 PASS |
+| DataFrame-SHA-256-Referenzprüfungen | 2/2 PASS |
+| Abschließende Referenzprüfungen | 20/20 PASS |
+| Maximale absolute Referenzabweichung | 0 |
+
+Die veröffentlichte Notebook-Version wurde über GitHub
+in Google Colab geöffnet und nach einem Neustart der
+Laufzeitumgebung vollständig ausgeführt.
+
+Alle 20 abschließenden Referenzprüfungen stimmten mit
+dem zuvor gesicherten Analysestand überein.
+
+## 7. Technische Notebook-Integrität
+
+Die veröffentlichte Portfolio-Version wurde technisch
+bereinigt, um unnötige personenbezogene Ausführungsmetadaten
+und interaktive Colab-Bestandteile zu entfernen.
+
+Python-Quelltexte, Markdown-Inhalte, statistische Ergebnisse,
+Tabellen und Visualisierungen wurden dabei erhalten.
+
+| Prüfserie | Ergebnis |
+|---|---|
+| Technische Notebook-Bereinigung | 40/40 PASS |
+| Unabhängige Dateikontrolle | 16/16 PASS |
+| GitHub-Integritätsprüfung | 6/6 PASS |
+
+## 8. Methodische und technische Abgrenzung
+
+Die Analyse basiert laut Auskunft von MSIT auf vollständig
+synthetisch erzeugten Kursdaten.
+
+Statistische Signifikanz, praktische Relevanz und methodische
+Einschränkungen werden getrennt beurteilt.
+
+Zusammenhänge aus Beobachtungsdaten werden nicht als
+kausale Wirkungsnachweise interpretiert.
+
+Die Wirksamkeit von SMS-Erinnerungen soll durch ein
+geeignetes randomisiertes Versuchsdesign untersucht werden.
+
+Die bestandenen Qualitätsprüfungen bestätigen die technische
+und numerische Konsistenz der geprüften Referenzwerte,
+nicht automatisch die statistische oder kausale Validität.
+
+Die vollständige plattformübergreifende Reproduzierbarkeit
+wurde nicht getestet. Die requirements.txt dokumentiert
+die direkten Analysebibliotheken, stellt jedoch keine
+vollständige Sperrdatei aller transitiven Abhängigkeiten dar.
+
+## 9. Projektnavigation
 
 - [Projektübersicht](../README.md)
 - [Datengrundlage](../data/)
+- [Python-Abhängigkeiten](../requirements.txt)
 - [Management Summary](../reports/Solace_Management_Summary.pdf)
 - [Checkpoint-Dokumentation 1–4](../reports/Solace_Checkpoints_1-4.pdf)
 - [Abschlusspräsentation](../presentation/Solace_Health_Clinics_Presentation.pdf)
