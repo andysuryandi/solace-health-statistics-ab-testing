@@ -128,11 +128,15 @@ Die Wirksamkeit von SMS-Erinnerungen sollte mit einem geeigneten randomisierten 
 
 | Dokument | Beschreibung |
 |---|---|
+| [Statistisches Analyse-Notebook](notebooks/Solace_Health_Statistics_Suryandi.ipynb) | Vollständige statistische Analyse mit Python |
+| [Notebook in Google Colab öffnen](https://colab.research.google.com/github/andysuryandi/solace-health-statistics-ab-testing/blob/main/notebooks/Solace_Health_Statistics_Suryandi.ipynb) | Interaktive Ausführung der Analyse |
 | [Management Summary](reports/Solace_Management_Summary.pdf) | Zentrale Erkenntnisse und Handlungsempfehlungen |
 | [Checkpoint-Dokumentation 1–4](reports/Solace_Checkpoints_1-4.pdf) | Statistische Analysen und methodische Entscheidungen |
 | [Abschlusspräsentation](presentation/Solace_Health_Clinics_Presentation.pdf) | Visuelle Zusammenfassung der Projektergebnisse |
 | [Datendokumentation](data/README.md) | Datenherkunft und Datenintegrität |
-| [Notebook-Dokumentation](notebooks/README.md) | Analyseaufbau, Methoden und technische Voraussetzungen |
+| [Notebook-Dokumentation](notebooks/README.md) | Analyseaufbau, Methoden und Reproduzierbarkeit |
+| [Reports-Dokumentation](reports/README.md) | Übersicht der Ergebnisberichte |
+| [Python-Abhängigkeiten](requirements.txt) | Validierte direkte Paketanforderungen |
 
 ---
 
@@ -144,23 +148,78 @@ solace-health-statistics-ab-testing/
 │   ├── README.md
 │   └── solace_visits.csv
 ├── notebooks/
-│   └── README.md
+│   ├── README.md
+│   └── Solace_Health_Statistics_Suryandi.ipynb
 ├── presentation/
 │   └── Solace_Health_Clinics_Presentation.pdf
 ├── reports/
 │   ├── README.md
 │   ├── Solace_Checkpoints_1-4.pdf
 │   └── Solace_Management_Summary.pdf
-└── README.md
+├── README.md
+└── requirements.txt
 ```
-
 ---
 
 ## 10. Reproduzierbarkeit und Qualitätssicherung
 
-Die statistische Analyse wurde mit Python in Google Colab entwickelt.
+Die statistische Analyse wurde mit Python in Google Colab
+entwickelt und unter einer dokumentierten Referenzumgebung
+erfolgreich reproduziert.
 
-Die technische Qualitätssicherung umfasst automatisierte Datenintegritätsprüfungen, SHA-256-Referenzvergleiche, statistische Konsistenzprüfungen und die Dokumentation der Analyseumgebung.
+### Validierte Referenzumgebung
+
+| Komponente | Version / Information |
+|---|---|
+| Python | 3.13.18 |
+| Betriebssystem | Linux |
+| Architektur | x86_64 |
+| Laufzeitumgebung | Google Colab |
+
+Die sechs direkten Python-Abhängigkeiten sind in der
+[requirements.txt](requirements.txt) dokumentiert.
+
+### Technische Validierung
+
+Letzte technische Validierung: **17.12.2026**
+
+| Prüfbereich | Ergebnis |
+|---|---|
+| Validierung der Python-Abhängigkeiten | Erfolgreich |
+| Technische Notebook-Bereinigung | 40/40 PASS |
+| Unabhängige Dateikontrolle | 16/16 PASS |
+| GitHub-Integritätsprüfung | 6/6 PASS |
+| Reproduzierbarkeit der Referenzumgebung | 9/9 PASS |
+| Abschließende statistische Referenzprüfungen | 20/20 PASS |
+| Maximale absolute Referenzabweichung | 0 |
+
+### Analyse ausführen
+
+1. Das veröffentlichte Analyse-Notebook in Google Colab öffnen.
+2. Die dokumentierte Python-Umgebung kontrollieren.
+3. Bei Bedarf die erforderlichen Bibliotheken installieren.
+4. Die Laufzeitumgebung neu starten.
+5. Alle Notebook-Zellen ausführen.
+6. Die abschließenden Referenzprüfungen kontrollieren.
+
+Eine persönliche Google-Drive-Authentifizierung ist
+für den Datenimport nicht erforderlich.
+
+Weitere technische Informationen befinden sich in der
+[Notebook-Dokumentation](notebooks/README.md).
+
+### Technische Einschränkungen
+
+Die Reproduzierbarkeit wurde unter der dokumentierten
+Linux-Colab-Referenzumgebung bestätigt.
+
+Eine vollständige plattformübergreifende Validierung
+wurde nicht durchgeführt.
+
+Die bestandenen Qualitätsprüfungen bestätigen die
+technische und numerische Konsistenz der geprüften
+Referenzwerte, nicht automatisch die statistische
+oder kausale Validität.
 
 ### Veröffentlichungsstatus
 
