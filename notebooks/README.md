@@ -85,33 +85,112 @@ des lokal verfügbaren Repositorys.
 2. Die Python-Umgebung und Paketversionen kontrollieren.
 3. Bei Bedarf die dokumentierten Abhängigkeiten installieren.
 4. Die Laufzeitumgebung neu starten.
-5. Alle Notebook-Zellen ausführen.
+5. Alle Zellen des Analyse-Notebooks ausführen.
 6. Den abschließenden Bericht zur Reproduzierbarkeit prüfen.
 
 Der Datenimport erfolgt über eine lokale CSV-Datei oder
 direkt über GitHub. Eine persönliche Google-Drive-
-Authentifizierung ist für den Datenimport nicht erforderlich.
+Authentifizierung ist für den regulären Datenimport
+nicht erforderlich.
 
-### Validierungsergebnisse
+### Dokumentierte Referenzvalidierung
 
-Letzte technische Validierung: **17.12.2026**
+Referenzvalidierung: **17.12.2026**
 
-| Prüfbereich | Ergebnis |
+| Prüfbereich | Dokumentiertes Ergebnis |
 |---|---|
 | Referenzumgebung | 9/9 PASS |
 | Datenimportprüfung | 4/4 PASS |
 | Numerische Konsistenzprüfungen | 15/15 PASS |
 | IQR-Referenzprüfungen | 3/3 PASS |
 | DataFrame-SHA-256-Referenzprüfungen | 2/2 PASS |
-| Abschließende Referenzprüfungen | 20/20 PASS |
+| Abschließende numerische und datenbezogene Referenzprüfungen | 20/20 PASS |
 | Maximale absolute Referenzabweichung | 0 |
 
-Die veröffentlichte Notebook-Version wurde über GitHub
+Die damalige bereinigte Referenzversion wurde über GitHub
 in Google Colab geöffnet und nach einem Neustart der
 Laufzeitumgebung vollständig ausgeführt.
 
 Alle 20 abschließenden Referenzprüfungen stimmten mit
 dem zuvor gesicherten Analysestand überein.
+
+Diese Ergebnisse beziehen sich auf die damals geprüfte
+Notebook-Version. Eine erneute vollständige Ausführung
+der aktuell veröffentlichten Version wurde im Rahmen
+dieser abschließenden Veröffentlichungskontrolle
+nicht unabhängig bestätigt.
+
+## 7. Technische Notebook-Integrität
+
+### Validierung der bereinigten Referenzversion
+
+Im Rahmen der Portfolio-Vorbereitung wurde eine technisch
+bereinigte Notebook-Version erstellt, um unnötige
+personenbezogene Ausführungsmetadaten und interaktive
+Colab-Bestandteile zu entfernen.
+
+Python-Quelltexte, Markdown-Inhalte, statistische
+Ergebnisse, Tabellen und Visualisierungen wurden
+bei dieser Bereinigung erhalten.
+
+| Prüfserie | Dokumentiertes Ergebnis |
+|---|---|
+| Technische Notebook-Bereinigung | 40/40 PASS |
+| Unabhängige Dateikontrolle | 16/16 PASS |
+| GitHub-Integritätsprüfung der damaligen Referenzversion | 6/6 PASS |
+
+### Fachliche Aktualisierung
+
+Die Interpretation der Odds Ratio wurde in der
+abschließenden Gesamtzusammenfassung präzisiert.
+
+Für eine separat erzeugte, technisch bereinigte
+Release-Datei wurden folgende Prüfungen durchgeführt:
+
+| Prüfserie | Ergebnis |
+|---|---|
+| Kontrollierte Markdown-Aktualisierung | 20/20 PASS |
+| Validierung der Download-Datei | 3/3 PASS |
+
+### Aktuell veröffentlichte Notebook-Version
+
+| Merkmal | Aktueller Stand |
+|---|---|
+| Notebook-Zellen | 192 |
+| Markdown-Zellen | 125 |
+| Code-Zellen | 67 |
+| Gespeicherte Ausgaben | 348 |
+| Gespeicherte Visualisierungen | 18 |
+| Gespeicherte Python-Fehler | 0 |
+| Dateigröße | 4.113.938 Bytes |
+| Byteidentität mit der bereinigten Release-Datei | Nicht gegeben |
+| Colab-spezifische Metadaten | Vorhanden |
+| Interaktive HTML-Ausgaben | Vorhanden |
+| Vollständige technische Bereinigung | Nicht bestätigt |
+
+Die aktuell veröffentlichte Version enthält die
+fachliche Korrektur der Odds-Ratio-Interpretation.
+
+Die früheren technischen Integritätsprüfungen dürfen
+jedoch nicht uneingeschränkt auf diese Notebook-Version
+übertragen werden.
+
+### Ergänzende technische Notebooks
+
+| Notebook | Funktion |
+|---|---|
+| [Solace_Dependency_Validation.ipynb](./Solace_Dependency_Validation.ipynb) | Validierung der Python-Abhängigkeiten |
+| [Solace_Portfolio_Preparation.ipynb](./Solace_Portfolio_Preparation.ipynb) | Technische Portfolio-Vorbereitung und Qualitätssicherung |
+
+Diese Notebooks dokumentieren frühere technische
+Arbeitsschritte und enthalten versionsgebundene
+Referenzwerte.
+
+Sie sind für die reguläre Ausführung der statistischen
+Analyse nicht erforderlich.
+
+Die abschließende Datenschutzprüfung der veröffentlichten
+Notebook-Dateien bleibt offen.
 
 ## 7. Technische Notebook-Integrität
 
