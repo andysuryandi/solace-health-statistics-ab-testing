@@ -192,21 +192,6 @@ Analyse nicht erforderlich.
 Die abschließende Datenschutzprüfung der veröffentlichten
 Notebook-Dateien bleibt offen.
 
-## 7. Technische Notebook-Integrität
-
-Die veröffentlichte Portfolio-Version wurde technisch
-bereinigt, um unnötige personenbezogene Ausführungsmetadaten
-und interaktive Colab-Bestandteile zu entfernen.
-
-Python-Quelltexte, Markdown-Inhalte, statistische Ergebnisse,
-Tabellen und Visualisierungen wurden dabei erhalten.
-
-| Prüfserie | Ergebnis |
-|---|---|
-| Technische Notebook-Bereinigung | 40/40 PASS |
-| Unabhängige Dateikontrolle | 16/16 PASS |
-| GitHub-Integritätsprüfung | 6/6 PASS |
-
 ## 8. Methodische und technische Abgrenzung
 
 Die Analyse basiert laut Auskunft von MSIT auf vollständig
