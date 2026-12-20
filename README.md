@@ -10,23 +10,59 @@ Ein Data-Analytics-Portfolio-Projekt zur statistischen Untersuchung von Klinikte
 
 ## 1. Executive Summary
 
-Solace Health Clinics steht vor der Herausforderung, Wartezeiten zu reduzieren, versäumte Termine zu vermeiden und die Terminorganisation datenbasiert zu verbessern.
+Solace Health Clinics steht vor der Herausforderung,
+Wartezeiten zu reduzieren, versäumte Termine zu vermeiden
+und die Terminorganisation datenbasiert zu verbessern.
 
-Dieses Projekt verbindet explorative Datenanalyse, statistische Hypothesentests, Regressionsmodelle, Robustheitsprüfungen und experimentelles Design.
+Dieses Projekt verbindet explorative Datenanalyse,
+statistische Hypothesentests, Regressionsmodelle,
+Robustheitsprüfungen und experimentelles Design.
 
-Im Mittelpunkt steht nicht allein die statistische Signifikanz, sondern auch die praktische Relevanz der Ergebnisse, die Qualität der Datengrundlage und die methodische Belastbarkeit datenbasierter Entscheidungen.
+Im Mittelpunkt stehen die statistische Signifikanz,
+die praktische Relevanz der Ergebnisse, die Qualität
+der Datengrundlage und die methodische Belastbarkeit
+datenbasierter Entscheidungen.
 
 ### Zentrale Erkenntnisse
 
 | Analysebereich | Ergebnis |
 |---|---|
-| Datenqualität | 9 zusätzliche identische Datensätze identifiziert |
+| Datenqualität | 9 zusätzliche identische Datensätze entfernt |
 | Analysedatensatz | 1.200 eindeutige Kliniktermine |
 | Patientenstruktur | 1.180 unterschiedliche Patienten |
-| Fehlende Zufriedenheitsangaben | 123 |
+| Fehlende Zufriedenheitsangaben | 123 (10,25 %) |
 | Versäumte Termine | 129 (10,75 %) |
-| Wartezeiten in Downtown | Durchschnittlich 12,18 Minuten |
-| A/B-Testdesign | Methodische Überarbeitung des ursprünglichen Versuchsplans empfohlen |
+| No-show-Rate bei Urgent-Terminen | 17,17 % |
+| Durchschnittliche Wartezeit Downtown | 12,18 Minuten |
+| Durchschnittliche Wartezeit Riverside | 20,76 Minuten |
+| Standortdifferenz | +8,58 Minuten |
+| Effektstärke des Standortunterschieds | Cohen's d = 1,042 |
+| SMS-A/B-Test: angestrebte No-show-Reduktion | 2 Prozentpunkte |
+| Angestrebte statistische Power | 80 % |
+| Erforderliche auswertbare Stichprobe | 6.890–8.036 Patienten, abhängig von der Planungsannahme |
+| Referenzszenario mit vier Standorten | 7.254 zu randomisierende Patienten, rund 24 Monate Rekrutierungsdauer |
+
+### Managemententscheidung
+
+**Downtown:** Das durchschnittliche Serviceziel von
+15 Minuten wird in den untersuchten Daten statistisch
+signifikant unterschritten.
+
+**Riverside:** Die längeren Wartezeiten rechtfertigen
+eine priorisierte betriebliche Ursachenanalyse.
+Eine unmittelbare Personalverschiebung lässt sich
+aus den Ergebnissen allein nicht ableiten.
+
+**SMS-A/B-Test:** Der ursprüngliche Versuchsplan
+ermöglicht keinen belastbaren kausalen Wirksamkeitsnachweis.
+Empfohlen wird ein patientenbezogenes, standortstratifiziertes
+und ausreichend dimensioniertes randomisiertes Experiment.
+
+Die Wirksamkeit von SMS-Erinnerungen ist bislang
+nicht empirisch nachgewiesen.
+
+Die Ergebnisse basieren auf synthetischen Kursdaten
+und sind nicht unmittelbar auf reale Kliniken übertragbar.
 
 ---
 
