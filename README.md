@@ -185,7 +185,9 @@ solace-health-statistics-ab-testing/
 │   └── solace_visits.csv
 ├── notebooks/
 │   ├── README.md
-│   └── Solace_Health_Statistics_Suryandi.ipynb
+│   ├── Solace_Dependency_Validation.ipynb
+│   ├── Solace_Health_Statistics_Suryandi.ipynb
+│   └── Solace_Portfolio_Preparation.ipynb
 ├── presentation/
 │   └── Solace_Health_Clinics_Presentation.pdf
 ├── reports/
@@ -195,6 +197,146 @@ solace-health-statistics-ab-testing/
 ├── README.md
 └── requirements.txt
 ```
+
+Das statistische Analyse-Notebook bildet den analytischen
+Kern des Projekts. Die ergänzenden technischen Notebooks
+dokumentieren die Validierung der Python-Abhängigkeiten
+sowie die Vorbereitung und Qualitätssicherung
+der Portfolio-Version.
+
+---
+
+## 10. Reproduzierbarkeit und Qualitätssicherung
+
+Die statistische Analyse wurde mit Python in Google Colab
+entwickelt. Die Reproduzierbarkeit ausgewählter
+numerischer und datenbezogener Referenzergebnisse
+wurde unter einer dokumentierten Referenzumgebung
+erfolgreich geprüft.
+
+### Validierte Referenzumgebung
+
+| Komponente | Version / Information |
+|---|---|
+| Python | 3.13.18 |
+| Implementierung | CPython |
+| Betriebssystem | Linux |
+| Architektur | x86_64 |
+| Laufzeitumgebung | Google Colab |
+
+Die sechs direkten Python-Abhängigkeiten sind in der
+[requirements.txt](requirements.txt) dokumentiert.
+
+### Dokumentierte technische Validierung
+
+Referenzvalidierung: **17.12.2026**
+
+| Prüfbereich | Dokumentiertes Ergebnis |
+|---|---|
+| Validierung der Python-Abhängigkeiten | Erfolgreich |
+| Technische Bereinigung der Referenzversion | 40/40 PASS |
+| Unabhängige Kontrolle der bereinigten Referenzdatei | 16/16 PASS |
+| GitHub-Integritätsprüfung der damaligen Referenzversion | 6/6 PASS |
+| Referenzumgebung | 9/9 PASS |
+| Numerische Referenzprüfungen | 15/15 PASS |
+| IQR-Referenzprüfungen | 3/3 PASS |
+| DataFrame-SHA-256-Referenzprüfungen | 2/2 PASS |
+| Abschließende numerische und datenbezogene Referenzprüfungen | 20/20 PASS |
+| Maximale absolute Referenzabweichung | 0 |
+
+Die dokumentierten Prüfergebnisse beziehen sich auf
+den jeweils geprüften Referenzstand.
+
+### Fachliche Aktualisierung
+
+Im Rahmen der abschließenden Qualitätskontrolle wurde
+die Interpretation der Odds Ratio in der Gesamtzusammenfassung
+fachlich präzisiert.
+
+Für eine technisch bereinigte Veröffentlichungskopie
+dieser Korrektur wurden zusätzlich folgende Prüfungen
+erfolgreich durchgeführt:
+
+| Prüfbereich | Ergebnis |
+|---|---|
+| Kontrollierte Markdown-Aktualisierung | 20/20 PASS |
+| Validierung der Download-Datei | 3/3 PASS |
+
+Diese Prüfungen beziehen sich auf die separat erzeugte
+bereinigte Release-Datei und nicht auf die aktuell
+veröffentlichte GitHub-Datei.
+
+### Aktueller technischer Veröffentlichungsstand
+
+Die aktuell veröffentlichte Notebook-Version enthält
+die fachliche Korrektur, jedoch weiterhin Colab-spezifische
+Metadaten und interaktive HTML-Ausgaben.
+
+| Merkmal | Aktueller Stand |
+|---|---|
+| Notebook-Zellen | 192 |
+| Markdown-Zellen | 125 |
+| Code-Zellen | 67 |
+| Gespeicherte Ausgaben | 348 |
+| Gespeicherte Visualisierungen | 18 |
+| Gespeicherte Python-Fehler | 0 |
+| Dateigröße | 4.113.938 Bytes |
+| Byteidentität mit der bereinigten Release-Datei | Nicht gegeben |
+| Vollständige technische Bereinigung | Nicht bestätigt |
+
+Die aktuelle Notebook-Version wird bewusst beibehalten.
+Die früheren technischen Integritätsprüfungen dürfen
+daher nicht uneingeschränkt auf diese Version
+übertragen werden.
+
+### Analyse ausführen
+
+1. Das veröffentlichte Analyse-Notebook in Google Colab öffnen.
+2. Die dokumentierte Python-Umgebung kontrollieren.
+3. Bei Bedarf die erforderlichen Bibliotheken installieren.
+4. Die Laufzeitumgebung neu starten.
+5. Alle Zellen des Analyse-Notebooks ausführen.
+6. Die abschließenden Referenzprüfungen kontrollieren.
+
+Eine persönliche Google-Drive-Authentifizierung ist
+für den regulären Datenimport nicht erforderlich.
+
+Die ergänzenden technischen Notebooks dokumentieren
+frühere Validierungs- und Veröffentlichungsschritte.
+Sie enthalten versionsgebundene Referenzwerte und sind
+nicht Bestandteil der regulären statistischen Analyse.
+
+Weitere technische Informationen befinden sich in der
+[Notebook-Dokumentation](notebooks/README.md).
+
+### Technische Einschränkungen
+
+Die Reproduzierbarkeit ausgewählter Referenzergebnisse
+wurde unter der dokumentierten Linux-Colab-Umgebung
+bestätigt.
+
+Eine vollständige plattformübergreifende Validierung
+wurde nicht durchgeführt.
+
+Die bestandenen Qualitätsprüfungen unterstützen die
+rechnerische Konsistenz und technische Nachvollziehbarkeit.
+Sie bestätigen nicht automatisch die fachliche Datenqualität,
+statistische Validität oder kausale Identifizierbarkeit.
+
+### Veröffentlichungsstatus
+
+Das statistische Analyse-Notebook, die Datengrundlage,
+die Ergebnisberichte, die Abschlusspräsentation und
+die dokumentierten Python-Abhängigkeiten sind auf
+GitHub verfügbar.
+
+Die Ergebnisberichte und die Abschlusspräsentation
+wurden im Rahmen der abschließenden fachlichen
+Qualitätskontrolle aktualisiert.
+
+Die abschließende Datenschutzprüfung und die Klärung
+der Veröffentlichungsrechte der Kursdaten bleiben offen.
+
 ---
 
 ## 10. Reproduzierbarkeit und Qualitätssicherung
