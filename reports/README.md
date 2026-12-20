@@ -36,10 +36,38 @@ das veröffentlichte statistische Analyse-Notebook.
 - [Vollständiges Analyse-Notebook](../notebooks/Solace_Health_Statistics_Suryandi.ipynb)
 - [Analysedokumentation und Reproduzierbarkeit](../notebooks/README.md)
 
-Die veröffentlichte Notebook-Version wurde unter der
-dokumentierten Google-Colab-Referenzumgebung erfolgreich
-ausgeführt. Alle 20 abschließenden numerischen und
-datenbezogenen Referenzprüfungen wurden bestanden.
+Die Reproduzierbarkeit ausgewählter numerischer und
+datenbezogener Referenzergebnisse wurde unter der
+dokumentierten Google-Colab-Referenzumgebung geprüft.
+
+Alle 20 abschließenden Referenzprüfungen der damaligen
+bereinigten Notebook-Version wurden bestanden.
+
+Diese Validierung bezieht sich auf den geprüften
+Referenzstand und ist nicht mit einer vollständigen
+technischen Integritätsbestätigung der aktuell
+veröffentlichten Notebook-Version gleichzusetzen.
+
+### Fachliche Qualitätssicherung der Ergebnisberichte
+
+Das Management Summary, die Checkpoint-Dokumentation
+und die Abschlusspräsentation wurden im Rahmen der
+abschließenden fachlichen Qualitätskontrolle überarbeitet.
+
+Die Aktualisierungen berücksichtigen insbesondere:
+
+- Transparente Dokumentation der synthetischen Datenherkunft.
+- Präzisierung der statistischen Auswertungsverfahren.
+- Konsistente Darstellung zentraler Analyseergebnisse.
+- Differenzierung von statistischer Signifikanz und
+  praktischer Relevanz.
+- Präzisierung der Power-Analyse und Stichprobenplanung.
+- Transparente Darstellung der Rekrutierungsannahmen.
+- Abgrenzung beobachteter Zusammenhänge von kausalen
+  Wirkungsnachweisen.
+
+Die Wirksamkeit von SMS-Erinnerungen ist bislang
+nicht empirisch nachgewiesen.
 
 ## 5. Methodische Abgrenzung
 
