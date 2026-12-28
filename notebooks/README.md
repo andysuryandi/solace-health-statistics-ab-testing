@@ -175,22 +175,22 @@ Die früheren technischen Integritätsprüfungen dürfen
 jedoch nicht uneingeschränkt auf diese Notebook-Version
 übertragen werden.
 
-### Ergänzende technische Notebooks
+### Historische technische Validierung
 
-| Notebook | Funktion |
-|---|---|
-| [Solace_Dependency_Validation.ipynb](./Solace_Dependency_Validation.ipynb) | Validierung der Python-Abhängigkeiten |
-| [Solace_Portfolio_Preparation.ipynb](./Solace_Portfolio_Preparation.ipynb) | Technische Portfolio-Vorbereitung und Qualitätssicherung |
+Die ergänzenden technischen Notebooks zur Validierung
+der Python-Abhängigkeiten und zur Portfolio-Vorbereitung
+sind nicht mehr Bestandteil des veröffentlichten
+Repositorys.
 
-Diese Notebooks dokumentieren frühere technische
-Arbeitsschritte und enthalten versionsgebundene
-Referenzwerte.
+Die dokumentierten Prüfergebnisse beziehen sich auf
+die jeweils geprüften historischen Referenzversionen.
 
-Sie sind für die reguläre Ausführung der statistischen
-Analyse nicht erforderlich.
+Die ergänzenden technischen Notebooks sind für die
+reguläre Ausführung der statistischen Analyse
+nicht erforderlich.
 
-Die abschließende Datenschutzprüfung der veröffentlichten
-Notebook-Dateien bleibt offen.
+Die abschließende Datenschutzprüfung des aktuell
+veröffentlichten Analyse-Notebooks bleibt offen.
 
 ## 8. Methodische und technische Abgrenzung
 
