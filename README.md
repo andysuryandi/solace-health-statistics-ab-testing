@@ -328,14 +328,25 @@ statistische Validität oder kausale Identifizierbarkeit.
 Das statistische Analyse-Notebook, die Datengrundlage,
 die Ergebnisberichte, die Abschlusspräsentation und
 die dokumentierten Python-Abhängigkeiten sind auf
-GitHub verfügbar.
+GitHub öffentlich verfügbar.
 
 Die Ergebnisberichte und die Abschlusspräsentation
 wurden im Rahmen der abschließenden fachlichen
 Qualitätskontrolle aktualisiert.
 
-Die abschließende Datenschutzprüfung und die Klärung
-der Veröffentlichungsrechte der Kursdaten bleiben offen.
+Die Genehmigung zur Veröffentlichung des Kursprojekts
+einschließlich der synthetischen Originaldaten wurde
+am 28.12.2026 durch Masterschool bestätigt.
+
+Die Veröffentlichung dient ausschließlich Bildungs-,
+Demonstrations- und Portfoliozwecken.
+
+Die abschließende technische Datenschutzprüfung der
+veröffentlichten Notebook-Version steht noch aus.
+
+**Educational Context and Data Disclaimer**
+
+This project was completed as part of the Data Analytics program at Masterschool. The dataset is synthetic, contains no real personal data, and was created for educational purposes.
 
 ---
 
