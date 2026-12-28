@@ -185,9 +185,7 @@ solace-health-statistics-ab-testing/
 │   └── solace_visits.csv
 ├── notebooks/
 │   ├── README.md
-│   ├── Solace_Dependency_Validation.ipynb
-│   ├── Solace_Health_Statistics_Suryandi.ipynb
-│   └── Solace_Portfolio_Preparation.ipynb
+│   └── Solace_Health_Statistics_Suryandi.ipynb
 ├── presentation/
 │   └── Solace_Health_Clinics_Presentation.pdf
 ├── reports/
@@ -199,10 +197,9 @@ solace-health-statistics-ab-testing/
 ```
 
 Das statistische Analyse-Notebook bildet den analytischen
-Kern des Projekts. Die ergänzenden technischen Notebooks
-dokumentieren die Validierung der Python-Abhängigkeiten
-sowie die Vorbereitung und Qualitätssicherung
-der Portfolio-Version.
+Kern des Projekts. Die Repository-Struktur konzentriert
+sich auf die für die Analyse, Ergebnisvermittlung und
+Reproduzierbarkeit relevanten Dateien.
 
 ---
 
